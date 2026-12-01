@@ -582,25 +582,7 @@ document.querySelectorAll('a.buy').forEach(function(a){
     try{fbq('track','AddToCart',{content_name:'Planner Muslimah 2027',content_ids:['planner-2027-id'],content_type:'product',value:29000,currency:'IDR'});}catch(e){}
   });
 });
-/* Affiliate: littlesnoor.com/planner/?ref=nama -> tombol Beli memakai link affiliate Lynk orang itu */
-(function(){
-  var AFF={
-    nuraini:"https://lynk.id/a/1029826339",
-    ar:"https://lynk.id/a/3581187669",
-    naf:"https://lynk.id/a/2894453516",
-    phd:"https://lynk.id/a/6540411323"
-  };
-  var KEY="ln_ref", DAYS=30, ref=null;
-  try{
-    var q=(new URLSearchParams(location.search).get("ref")||"").toLowerCase();
-    if(AFF[q]){localStorage.setItem(KEY,JSON.stringify({r:q,t:Date.now()}));}
-    var o=JSON.parse(localStorage.getItem(KEY)||"null");
-    if(o&&AFF[o.r]&&Date.now()-o.t<DAYS*864e5){ref=o.r;}
-  }catch(e){var q2=(location.search.match(/[?&]ref=([^&]+)/)||[])[1];if(q2&&AFF[q2.toLowerCase()])ref=q2.toLowerCase();}
-  if(!ref)return;
-  var links=document.querySelectorAll('a[href^="https://lynk.id/littlesnoor"]');
-  for(var i=0;i<links.length;i++){links[i].href=AFF[ref];}
-})();
+try{localStorage.removeItem("ln_ref")}catch(e){}
 </script>
 </body>
 </html>
