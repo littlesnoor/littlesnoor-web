@@ -284,12 +284,13 @@ footer .slog{margin-top:8px;font-size:13px}
 .ttoast .av{flex:none;width:36px;height:36px;border-radius:50%;background:var(--t);color:var(--c);font-weight:700;display:grid;place-items:center}
 .ttoast p{font-size:12.5px;line-height:1.45;margin:0}.ttoast small{display:block;color:var(--muted);font-size:11.5px;margin-top:3px}.ttoast .st{color:var(--gold);font-size:11px}
 @media (max-width:760px){.ttoast{left:12px;right:80px;bottom:84px;max-width:none}}
+@media (max-height:900px){.pbox{max-height:calc(100vh - 20px);overflow:auto}.ptop img{width:110px;margin-top:8px}.ptop{padding:18px 22px 14px}.pl li{padding:2px 0}}
 @media (prefers-reduced-motion:reduce){.wig,.gift,.ptop .tag{animation:none}}
 </style>
 </head>
 <body>
 
-<a class="rstrip buy" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">🌙 <b id="rsN">…</b> menuju Ramadhan 1448 H, siapkan dari sekarang<u>Ambil planner ›</u></a>
+<a class="rstrip buy" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">🎉 Promo tahun baru: <b><s style="opacity:.7;color:#fff">Rp35rb</s> Rp29rb</b> · tinggal <b id="rsN">…</b><u>Ambil promo ›</u></a>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#"><img src="../img/mark.png" alt=""><span>littlesnoor</span></a>
@@ -310,7 +311,7 @@ footer .slog{margin-top:8px;font-size:13px}
       <h1>Tahun 2027,<br><em>ditata dengan tenang.</em></h1>
       <p class="lead">Target, ibadah dan kebiasaan baik dalam satu aplikasi di HP-mu. Plus PDF-nya, kalau kamu lebih suka menulis di kertas atau tablet. Kamu dapat keduanya.</p>
       <div class="chips"><span>📱 Aplikasi di HP & laptop</span><span>📄 + PDF 59 halaman</span><span>🌙 Ramadhan 1448 H</span></div>
-      <div class="price-row"><span class="now">Rp29.000</span><s>Rp35.000</s><span class="tag">Sekali bayar</span></div>
+      <div class="price-row"><span class="now">Rp29.000</span><s>Rp35.000</s><span class="tag pnote" style="background:#FDECE4;color:#A5583A">Promo s.d. 31 Des</span><span class="tag">Sekali bayar</span></div>
       <div class="actions">
         <a class="btn btn-primary buy wig" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">Beli sekarang</a>
         <a class="btn btn-ghost" href="#fitur">Lihat fiturnya</a>
@@ -626,25 +627,29 @@ try{localStorage.removeItem("ln_ref")}catch(e){}
 <div class="ttoast" id="tt"></div>
 <div class="pov" id="pov" role="dialog" aria-modal="true"><div class="pbox">
   <div class="ptop"><button class="px" id="px" aria-label="Tutup">✕</button>
-    <span class="tag">✨ Siapkan 2027-mu</span>
+    <span class="tag">🎉 Promo Tahun Baru</span>
     <h3>Planner Muslimah 2027<br>+ Aplikasi di HP</h3><p>Sekali bayar, dipakai setahun penuh</p>
     <img src="../img/planner-2027-id.jpg" alt="Planner Muslimah 2027"></div>
   <div class="pbody">
-    <div class="pcd"><div><b id="cdD">0</b><small>hari</small></div><div><b id="cdH">0</b><small>jam</small></div><div><b id="cdM">0</b><small>menit</small></div><div><b id="cdS">0</b><small>detik</small></div></div>
-    <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:-6px 0 12px">menuju Ramadhan 1448 H 🌙</p>
+    <p class="pend" style="text-align:center;font-weight:600;font-size:13.5px;margin:0 0 8px;color:var(--terra)">⏰ Harga promo berakhir dalam</p><div class="pcd"><div><b id="cdD">0</b><small>hari</small></div><div><b id="cdH">0</b><small>jam</small></div><div><b id="cdM">0</b><small>menit</small></div><div><b id="cdS">0</b><small>detik</small></div></div>
+    <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:-6px 0 12px">lagi sampai promo berakhir · 31 Desember 2026</p>
     <ul class="pl"><li>📱 Aplikasi di HP &amp; laptop + PDF 59 halaman</li><li>🌙 Persiapan Ramadhan &amp; tilawah tracker</li><li>✅ Habit tracker, checklist ibadah, jurnal harian</li><li>🔄 Update fitur baru gratis</li></ul>
-    <div class="pprice"><b>Rp29.000</b><span>bukan langganan · bayar sekali saja</span></div>
+    <div class="pprice"><s style="color:var(--muted);font-size:16px;margin-right:8px">Rp35.000</s><b>Rp29.000</b><span>hemat Rp6.000 · bayar sekali, bukan langganan</span></div>
     <a class="pgo buy wig" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">Ambil sekarang 🎁</a>
     <button class="plater" id="plater">Nanti dulu, aku lihat-lihat dulu</button>
   </div></div></div>
 <script>
 (function(){
-  var RAM=new Date(2027,1,8,0,0,0), pov=document.getElementById("pov");
+  var RAM=new Date("2026-12-31T23:59:59+07:00"), pov=document.getElementById("pov");
   function pad(n){return n<10?"0"+n:n}
   function tick(){var ms=RAM-new Date();if(ms<0)ms=0;var d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,x=Math.floor(ms/1e3)%60;
     document.getElementById("cdD").textContent=d;document.getElementById("cdH").textContent=pad(h);document.getElementById("cdM").textContent=pad(m);document.getElementById("cdS").textContent=pad(x);
-    var r=document.getElementById("rsN");if(r)r.textContent=d>0?d+" hari lagi":"Sebentar lagi";}
-  tick();setInterval(tick,1000);
+    var r=document.getElementById("rsN");if(r)r.textContent=d>0?d+" hari lagi":"hari ini";}
+  if(new Date()>RAM){ /* promo selesai: harga normal Rp35rb */
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){n.nodeValue=n.nodeValue.replace(/Rp29rb/g,"Rp35rb").replace(/Rp29\.000/g,"Rp35.000").replace("hemat Rp6.000 · ","");}
+    document.querySelectorAll("s").forEach(function(x){x.remove()});document.querySelectorAll(".pnote,.pend,.pcd,.rstrip").forEach(function(x){x.remove()});
+    var tg=document.querySelector(".ptop .tag");if(tg)tg.textContent="✨ Siapkan 2027-mu";var lp=document.querySelector(".pbody > p");if(lp)lp.remove();
+  } else {tick();setInterval(tick,1000);}
   var seen=false;try{seen=sessionStorage.getItem("ln_pop")==="1"}catch(e){}
   function open(){pov.classList.add("on");seen=true;try{sessionStorage.setItem("ln_pop","1")}catch(e){}document.getElementById("gift").querySelector("i").style.display="none";}
   function close(){pov.classList.remove("on")}
