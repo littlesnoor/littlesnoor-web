@@ -217,7 +217,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,246,239,.92);backdro
 .testi .who{margin-top:14px;display:flex;align-items:center;gap:10px}
 .testi .av{width:40px;height:40px;border-radius:50%;background:var(--t);color:var(--c);font-weight:700;display:grid;place-items:center}
 .testi .who b{display:block;font-size:15px}.testi .who span{font-size:13px;color:var(--muted)}
-@media (max-width:900px){.testis{grid-template-columns:1fr}}
+.testi .tp{display:inline-block;margin-top:10px;font-style:normal;font-size:12px;font-weight:600;color:var(--c);background:var(--t);border-radius:999px;padding:3px 10px}
+.testis{align-items:start}.tdots{display:none}
+@media (max-width:900px){.testis{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:6px 4px 16px;margin:24px -20px 0;padding-left:20px;padding-right:20px;scrollbar-width:none}.testis::-webkit-scrollbar{display:none}
+.testi{flex:0 0 84%;scroll-snap-align:center}.tdots{display:block;text-align:center;font-size:12.5px;color:var(--muted);margin-top:4px}}
 /* faq */
 .faq{max-width:760px;margin:30px auto 0}
 details{background:#fff;border-radius:18px;margin-bottom:12px;box-shadow:0 4px 14px rgba(20,50,60,.05)}
@@ -286,6 +289,30 @@ footer .slog{margin-top:8px;font-size:13px}
 @media (max-width:760px){.ttoast{left:12px;right:80px;bottom:84px;max-width:none}}
 @media (max-height:900px){.pbox{max-height:calc(100vh - 20px);overflow:auto}.ptop img{width:110px;margin-top:8px}.ptop{padding:18px 22px 14px}.pl li{padding:2px 0}}
 @media (prefers-reduced-motion:reduce){.wig,.gift,.ptop .tag{animation:none}}
+
+/* hero: layar HP bergantian */
+.screen{position:relative}
+.screen .sl{position:absolute;inset:0;padding:20px 16px;opacity:0;transform:translateX(30px);transition:opacity .6s,transform .6s}
+.screen .sl.on{opacity:1;transform:none}
+@media (max-width:860px){.scap{max-width:calc(100% - 255px);min-width:120px;font-size:12px!important;line-height:1.3;white-space:normal}}@media (max-width:420px){.scap{max-width:calc(100% - 222px)}}
+@media (max-width:860px){.rcard p{font-size:9.5px}.screen .sl .today+.today{display:none}.screen .sl .today:last-child{display:block}}
+.hcal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:8px}
+.hcal i{aspect-ratio:1;border-radius:50%;font-style:normal;font-size:9px;display:grid;place-items:center;color:var(--ink);font-weight:600}
+.hleg{display:flex;gap:10px;font-size:9.5px;color:var(--muted);margin-bottom:10px}.hleg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px;vertical-align:-1px}
+.rcard{background:linear-gradient(135deg,#22687A,#4FA3B8);color:#fff;border-radius:16px;padding:12px;margin-bottom:10px}
+.rcard small{font-size:10px;opacity:.85}.rcard b{display:block;font-size:22px;margin:2px 0 6px}.rcard p{font-size:10px;line-height:1.45;opacity:.95}.rcard em{font-size:9px;opacity:.8}
+.rg{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin-top:8px}.rg i{aspect-ratio:1;border-radius:3px;background:#eee}.rg i.y{background:var(--c)}
+.kw{background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 12px rgba(0,0,0,.05);margin-bottom:10px}
+.kw small{font-size:10px;color:var(--muted)}.kw b{display:block;font-size:20px;color:var(--c)}.kw b span{font-size:14px}.kw em{font-size:10px;color:var(--muted)}
+.kw p{font-size:10.5px;margin-top:6px;line-height:1.4}.kw p span{color:var(--muted)}
+.sw{display:flex;gap:6px;margin-top:8px}.sw i{width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #ddd}
+.sdots{position:absolute;right:4%;bottom:-22px;width:270px;display:flex;justify-content:center;gap:6px;z-index:3}
+.sdots i{width:7px;height:7px;border-radius:9px;background:#BFDCE2;transition:.3s;cursor:pointer}.sdots i.on{width:20px;background:var(--c)}
+@media (max-width:860px){.sdots{width:240px}}@media (max-width:420px){.sdots{width:212px;right:0}.screen .sl{padding:16px 12px}}
+.bonus{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.bonus div{background:#fff;border-radius:20px;padding:20px;box-shadow:0 6px 18px rgba(20,50,60,.06)}
+.bonus .ic{font-size:26px}.bonus b{display:block;margin:6px 0 4px;font-size:15.5px}.bonus span{font-size:13.5px;color:var(--muted)}
+@media (max-width:760px){.bonus{grid-template-columns:1fr 1fr;gap:10px}.bonus div{padding:14px}.bonus b{font-size:14px}.bonus span{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -321,7 +348,7 @@ footer .slog{margin-top:8px;font-size:13px}
     <div class="stage" aria-hidden="true">
       <div class="blob"></div>
       <img class="cover" src="../img/planner-2027-id.jpg" alt="">
-      <div class="phone"><div class="screen">
+      <div class="phone"><div class="screen"><div class="sl on">
         <div class="hi">Selamat pagi 🤍</div>
         <div class="sub">Jumat, 8 Januari 2027 · 28 Rajab 1448 H</div>
         <div class="today"><b>📖 Jurnal hari ini</b><div class="bar"><i></i></div><small style="color:var(--muted);font-size:10px">3 dari 5 ibadah tercentang</small></div>
@@ -334,9 +361,25 @@ footer .slog{margin-top:8px;font-size:13px}
           <div style="background:#EFE8F4">Muhasabah<small>bulanan</small></div>
           <div style="background:#E3F0F2">Ramadhan<small>1448 H</small></div>
         </div>
-      </div></div>
-      <div class="pill-float" style="left:6%;bottom:60px;transform:rotate(-4deg)">✓ Tilawah hari ini</div>
-      <div class="pill-float" style="right:0;bottom:16px;transform:rotate(3deg);background:var(--gold)">🔥 Habit 21 hari</div>
+      </div><div class="sl">
+  <div class="hi">Habit tracker 🔥</div><div class="sub">Desember · warna sesuai pencapaian</div>
+  <div class="hcal"><i style="background:#22687A;color:#fff">1</i><i style="background:#7DB9C7;color:#fff">2</i><i style="background:#7DB9C7;color:#fff">3</i><i style="background:#22687A;color:#fff">4</i><i style="background:#3E8EA0;color:#fff">5</i><i style="background:#7DB9C7;color:#fff">6</i><i style="background:#3E8EA0;color:#fff">7</i><i style="background:#7DB9C7;color:#fff">8</i><i style="background:#7DB9C7;color:#fff">9</i><i style="background:#22687A;color:#fff">10</i><i style="background:#7DB9C7;color:#fff">11</i><i style="background:#22687A;color:#fff">12</i><i style="background:#3E8EA0;color:#fff">13</i><i style="background:#3E8EA0;color:#fff">14</i><i style="background:#7DB9C7;color:#fff">15</i><i style="background:#22687A;color:#fff">16</i><i style="background:#22687A;color:#fff">17</i><i style="background:#7DB9C7;color:#fff">18</i><i style="background:#3E8EA0;color:#fff">19</i><i style="background:#7DB9C7;color:#fff">20</i><i style="background:#E6EEF0;">21</i><i style="background:#BFDCE2;">22</i><i style="background:#BFDCE2;">23</i><i style="background:#3E8EA0;">24</i><i style="background:#3E8EA0;">25</i><i style="background:#3E8EA0;">26</i><i style="background:#E6EEF0;">27</i><i style="background:#BFDCE2;">28</i><i style="background:#22687A;">29</i><i style="background:#22687A;">30</i><i style="background:#3E8EA0;">31</i></div>
+  <div class="hleg"><span><i style="background:#22687A"></i>100%</span><span><i style="background:#7DB9C7"></i>50%</span><span><i style="background:#E6EEF0"></i>0%</span></div>
+  <div class="today"><b>Tilawah 1 halaman</b><div class="bar"><i style="width:86%"></i></div><small style="color:var(--muted);font-size:10px">26 dari 31 hari ✓</small></div>
+  <div class="today"><b>Dzikir pagi petang</b><div class="bar"><i style="width:64%"></i></div><small style="color:var(--muted);font-size:10px">20 dari 31 hari ✓</small></div>
+</div><div class="sl">
+  <div class="hi">Ramadhan 1448 H 🌙</div><div class="sub">Hitung mundur yang bisa dibagikan</div>
+  <div class="rcard"><small>Menuju Ramadhan</small><b><span class="rdays">68</span> hari lagi</b><p>“Barangsiapa berpuasa Ramadhan karena iman dan mengharap pahala, diampuni dosanya yang telah lalu.”</p><em>HR. Bukhari &amp; Muslim</em></div>
+  <div class="go" style="background:#E2B23C;color:#4A3608">📤 Bagikan ke status</div>
+  <div class="today"><b>Target tilawah · 30 juz</b><div class="rg"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+</div><div class="sl">
+  <div class="hi">Bonus di aplikasi ✨</div><div class="sub">Kosakata Inggris tiap hari</div>
+  <div class="kw"><small>Kata hari ini</small><b>Grateful <span>🔊</span></b><em>/ˈɡreɪt.fəl/ · bersyukur</em><p>“I am grateful for today.”<br><span>Aku bersyukur untuk hari ini.</span></p></div>
+  <div class="today"><b>🎨 Ganti tampilan</b><div class="sw"><i style="background:#22687A"></i><i style="background:#B76E79"></i><i style="background:#5E8B6A"></i><i style="background:#5B4370"></i><i style="background:#E2B23C"></i><i style="background:linear-gradient(135deg,#9CC9A5,#5E8B6A)"></i></div></div>
+  <div class="today"><b>🎙️ Tulis, ketik, atau rekam suara</b><small style="color:var(--muted);font-size:10px;display:block;margin-top:4px">Ngomong aja, otomatis jadi teks</small></div>
+</div></div></div>
+      <div class="pill-float scap" style="left:0;top:14px;transform:rotate(-4deg)">📖 Beranda planner</div><div class="sdots"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="pill-float hpill" style="right:0;bottom:16px;transform:rotate(3deg);background:var(--gold);transition:opacity .4s">🔥 Habit 21 hari</div>
     </div>
   </div>
 </section>
@@ -395,6 +438,25 @@ footer .slog{margin-top:8px;font-size:13px}
 
     </div>
     <p class="voice">🎙️ <b>Malas mengetik?</b> Halaman isian di aplikasinya bisa diisi pakai suara.</p>
+  </div>
+</section>
+
+<!-- BONUS APLIKASI -->
+<section id="bonus" style="padding-top:10px">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Bukan cuma planner</span>
+      <h2>Di dalam aplikasinya ada banyak fitur lain 🎁</h2>
+      <p class="lead">Semua ikut kamu dapat dengan sekali bayar, dan terus bertambah lewat update gratis.</p>
+    </div>
+    <div class="bonus">
+      <div><span class="ic">🇬🇧</span><b>Kosakata Inggris harian</b><span>Satu kata baru tiap hari, lengkap dengan arti, contoh kalimat dan suara pengucapan yang natural.</span></div>
+      <div><span class="ic">🎨</span><b>Ganti tampilan</b><span>Pilih tema warna dan latar yang kamu suka, termasuk latar bernuansa alam.</span></div>
+      <div><span class="ic">✍️</span><b>Menulis sesukamu</b><span>Ketik, tulis tangan, atau rekam suara yang otomatis jadi teks.</span></div>
+      <div><span class="ic">🔔</span><b>Pengingat</b><span>Diingatkan untuk menulis dan mengecek target, biar tetap istiqamah.</span></div>
+      <div><span class="ic">☁️</span><b>Online &amp; offline</b><span>Tetap bisa dipakai tanpa internet, lalu tersinkron otomatis di HP dan laptop.</span></div>
+      <div><span class="ic">🏅</span><b>Lencana &amp; Traktiran</b><span>Lencana untuk yang rutin menulis, dan Traktiran bulanan untuk user paling konsisten.</span></div>
+    </div>
   </div>
 </section>
 
@@ -474,13 +536,22 @@ footer .slog{margin-top:8px;font-size:13px}
       <h2>Cerita mereka setelah pakai littlesnoor 🤍</h2>
     </div>
     <div class="testis">
+      <div class="testi"><p>Alhamdulillah sejauh ini bagus aplikasinya, tetap bisa mode offline dan langsung sinkron ketika mode online. Untuk fitur mungkin ke depannya bisa ditambah lagi.</p>
+        <div class="who"><span class="av">P</span><div><b>User P.</b><span>Pakai online &amp; offline</span></div></div><em class="tp">Planner Muslimah 2027</em></div>
       <div class="testi"><p>Saya orangnya suka buat plan, cuma kadang tidak konsisten karena tidak ada pengingat. Insya Allah semoga dengan wasilah planner ini saya bisa istiqamah menjalankan plan yang sudah direncanakan.</p>
-        <div class="who"><span class="av">R</span><div><b>Radiah</b><span>Si suka bikin rencana</span></div></div></div>
+        <div class="who"><span class="av">R</span><div><b>User R.</b><span>Si suka bikin rencana</span></div></div><em class="tp">Planner Muslimah 2027</em></div>
+      <div class="testi"><p>All in one tools untuk menata hidup! Paperless, dan yang paling penting ramah di dompet. Baarakallaahu fiik untuk dinda creatornya, semoga bisa menjadi amal jariyah.</p>
+        <div class="who"><span class="av">N</span><div><b>User N.</b><span>Si penata hidup</span></div></div><em class="tp">Cukup &amp; Planner Muslimah 2027</em></div>
       <div class="testi"><p>Saya selalu mencatat sebelum tidur. Aplikasi littlesnoor sangat membantu. Ada reminder juga, dan setiap tabel isian bisa rekam suara, jadi sambil baring nggak perlu ngetik lagi, cukup ngomong aja dan otomatis jadi teks. Jadinya seperti curhat sama seseorang, padahal sama littlesnoor 😁 Thanks littlesnoor sudah bikin malamku selalu lega ✨</p>
-        <div class="who"><span class="av">H</span><div><b>Hanan</b><span>Ngejurnal sebelum tidur</span></div></div></div>
+        <div class="who"><span class="av">H</span><div><b>User H.</b><span>Ngejurnal sebelum tidur</span></div></div><em class="tp">Paket 5 produk</em></div>
+      <div class="testi"><p>Saya sangat bersyukur dan bahagia bisa checkout produk littlesnoor. Produknya sangat bermanfaat karena saya biasa menulis di WhatsApp atau di notes HP dan itu berantakan. Sejak punya littlesnoor, notes-ku lebih rapi dan terarsipkan dengan baik. Kapan waktu butuh dibaca ulang, tinggal buka aplikasi 😍</p>
+        <div class="who"><span class="av">W</span><div><b>User W.</b><span>Notes-nya jadi rapi</span></div></div><em class="tp">Paket 5 produk</em></div>
       <div class="testi"><p>Selama ini aku suka nyatat materi kajian atau rapat di WhatsApp aja. Buat grup bareng temen, terus catat materi di grup itu. Sekarang materinya dicatat di Catatan Majelis, jadi lebih menyenangkan dan memudahkan. Semoga bernilai pahala untuk yang buat aplikasi 🥰</p>
-        <div class="who"><span class="av">A</span><div><b>Afifah</b><span>Si rajin catat kajian</span></div></div></div>
+        <div class="who"><span class="av">A</span><div><b>User A.</b><span>Si rajin catat kajian</span></div></div><em class="tp">Catatan Majelis &amp; Catat Usaha</em></div>
+      <div class="testi"><p>Selalu mengusahakan meninggalkan jejak setiap kajian atau pertemuan. Nah… aplikasi ini sangat membantu memudahkan dalam hal pencatatan.</p>
+        <div class="who"><span class="av">F</span><div><b>User F.</b><span>Rajin meninggalkan jejak</span></div></div><em class="tp">Catatan Majelis &amp; Catat Usaha</em></div>
     </div>
+    <p class="tdots">← geser untuk baca cerita lainnya →</p>
   </div>
 </section>
 
@@ -633,7 +704,7 @@ try{localStorage.removeItem("ln_ref")}catch(e){}
   <div class="pbody">
     <p class="pend" style="text-align:center;font-weight:600;font-size:13.5px;margin:0 0 8px;color:var(--terra)">⏰ Harga promo berakhir dalam</p><div class="pcd"><div><b id="cdD">0</b><small>hari</small></div><div><b id="cdH">0</b><small>jam</small></div><div><b id="cdM">0</b><small>menit</small></div><div><b id="cdS">0</b><small>detik</small></div></div>
     <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:-6px 0 12px">lagi sampai promo berakhir · 31 Desember 2026</p>
-    <ul class="pl"><li>📱 Aplikasi di HP &amp; laptop + PDF 59 halaman</li><li>🌙 Persiapan Ramadhan &amp; tilawah tracker</li><li>✅ Habit tracker, checklist ibadah, jurnal harian</li><li>🔄 Update fitur baru gratis</li></ul>
+    <ul class="pl"><li>📱 Aplikasi di HP &amp; laptop + PDF 59 halaman</li><li>🌙 Persiapan Ramadhan &amp; tilawah tracker</li><li>✅ Habit tracker, checklist ibadah, jurnal harian</li><li>🎁 Bonus: kosakata Inggris harian &amp; ganti tema</li><li>🔄 Update fitur baru gratis</li></ul>
     <div class="pprice"><s style="color:var(--muted);font-size:16px;margin-right:8px">Rp35.000</s><b>Rp29.000</b><span>hemat Rp6.000 · bayar sekali, bukan langganan</span></div>
     <a class="pgo buy wig" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">Ambil sekarang 🎁</a>
     <button class="plater" id="plater">Nanti dulu, aku lihat-lihat dulu</button>
@@ -664,11 +735,19 @@ try{localStorage.removeItem("ln_ref")}catch(e){}
     document.addEventListener("mouseout",function(e){if(!seen&&!e.relatedTarget&&e.clientY<5){clearTimeout(t);open()}});
   }
   /* testimoni asli dari halaman ini, muncul bergantian */
-  var T=[].slice.call(document.querySelectorAll("#testimoni .testi")).map(function(el){var p=el.querySelector("p").textContent,b=el.querySelector(".who b").textContent;return {t:p.length>90?p.slice(0,87).replace(/\s+\S*$/,"")+"…":p,n:"User "+b.charAt(0)+".",a:b.charAt(0)}});
+  var T=[].slice.call(document.querySelectorAll("#testimoni .testi")).map(function(el){var p=el.querySelector("p").textContent,b=el.querySelector(".who b").textContent;return {t:p.length>90?p.slice(0,87).replace(/\s+\S*$/,"")+"…":p,n:b,a:el.querySelector(".av").textContent}});
   var tt=document.getElementById("tt"),i=0;
-  function show(){if(!T.length||pov.classList.contains("on"))return;var o=T[i++%T.length];tt.innerHTML='<span class="av">'+o.a+'</span><div><span class="st">★★★★★</span><p>“'+o.t.replace(/</g,"&lt;")+'”</p><small>'+o.n+' · pengguna littlesnoor</small></div>';tt.classList.add("on");setTimeout(function(){tt.classList.remove("on")},6500);}
+  function show(){var ts=document.getElementById("testimoni").getBoundingClientRect();if(!T.length||pov.classList.contains("on")||(ts.top<innerHeight&&ts.bottom>0))return;var o=T[i++%T.length];tt.innerHTML='<span class="av">'+o.a+'</span><div><span class="st">★★★★★</span><p>“'+o.t.replace(/</g,"&lt;")+'”</p><small>'+o.n+' · pengguna littlesnoor</small></div>';tt.classList.add("on");setTimeout(function(){tt.classList.remove("on")},6500);}
   setTimeout(function(){show();setInterval(show,16000)},5000);
 })();
+</script>
+<script>
+(function(){var S=[].slice.call(document.querySelectorAll(".screen .sl")),D=[].slice.call(document.querySelectorAll(".sdots i")),C=document.querySelector(".scap"),
+ L=["📖 Beranda planner","🔥 Habit tracker","🌙 Countdown Ramadhan","🎁 Kosakata & tema"],k=0,t;
+ var rd=document.querySelector(".rdays");if(rd)rd.textContent=Math.max(0,Math.floor((new Date(2027,1,8)-new Date())/864e5));
+ function go(n){S[k].classList.remove("on");D[k].classList.remove("on");k=(n+S.length)%S.length;S[k].classList.add("on");D[k].classList.add("on");if(C)C.textContent=L[k];var hp=document.querySelector(".hpill");if(hp)hp.style.opacity=k?0:1;}
+ function play(){clearInterval(t);t=setInterval(function(){go(k+1)},3200);}
+ D.forEach(function(d,i){d.onclick=function(){go(i);play();}});play();})();
 </script>
 </body>
 </html>
