@@ -241,10 +241,91 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
   .mcta b{background:#fff;color:var(--terra);padding:8px 14px;border-radius:999px;font-size:13px}
   body{padding-bottom:76px}
 }
+
+/* ===== upgrade: strip promo, intip aplikasi, testimoni, bonus, pop-up ===== */
+.xstrip{display:block;background:linear-gradient(90deg,#174E5C,#22687A,#2F8296);color:#fff;text-align:center;font-size:13.5px;padding:9px 14px;text-decoration:none}
+.xstrip b{color:#FFE29A}.xstrip u{text-decoration:none;background:#fff;color:var(--teal);border-radius:999px;padding:3px 10px;margin-left:8px;font-weight:700;font-size:12px;display:inline-block}
+@keyframes xwig{0%,84%,100%{transform:rotate(0) scale(1)}86%{transform:rotate(-4deg) scale(1.05)}88%{transform:rotate(4deg) scale(1.05)}90%{transform:rotate(-3deg) scale(1.05)}92%{transform:rotate(3deg) scale(1.04)}94%{transform:rotate(0) scale(1.02)}}
+@keyframes xbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes xpulse{0%{box-shadow:0 0 0 0 rgba(226,178,60,.65)}100%{box-shadow:0 0 0 16px rgba(226,178,60,0)}}
+@keyframes xflt{0%,100%{translate:0 0}50%{translate:0 -4px}}
+.xwig{animation:xwig 3.6s ease-in-out infinite}
+.price s{display:block;font-size:12px;color:var(--muted);font-weight:500}.xpromo{display:inline-block;background:#FDECE4;color:#A5583A;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;margin-top:3px}
+/* intip aplikasi */
+.xin{display:grid;grid-template-columns:1fr 300px;gap:46px;align-items:center;margin-top:34px}
+.xtabs{display:grid;gap:10px}
+.xtab{display:flex;gap:14px;align-items:center;text-align:left;background:#fff;border:2px solid transparent;border-radius:20px;padding:14px 16px;font:inherit;cursor:pointer;box-shadow:0 6px 18px rgba(60,35,25,.06);transition:.3s;color:var(--ink)}
+.xtab img{width:46px;border-radius:8px;flex:none}.xtab b{display:block;font-size:15px}.xtab .xd{display:block;font-size:13px;color:var(--muted)}
+.xtab.on{border-color:var(--c);transform:translateX(6px);box-shadow:0 10px 24px rgba(60,35,25,.12)}
+.xtab .xe{font-size:30px;width:46px;text-align:center;flex:none}
+.xph{position:relative;width:280px;height:560px;margin:0 auto;background:#1f2a2d;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(40,30,25,.3)}
+.xsc{position:relative;background:#F7FAFA;border-radius:34px;height:100%;overflow:hidden;font-size:12px}
+.xsl{position:absolute;inset:0;padding:22px 16px;opacity:0;transform:translateX(30px);transition:opacity .6s,transform .6s}
+.xsl.on{opacity:1;transform:none}
+.xsl h4{font-size:16px}.xsl .xs{color:var(--muted);font-size:11px;margin-bottom:12px}
+.xc{background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 12px rgba(0,0,0,.05);margin-bottom:10px}
+.xc b{font-size:12px}.xc small{display:block;color:var(--muted);font-size:10px}
+.xbar{height:7px;background:#eee;border-radius:9px;margin:7px 0 4px;overflow:hidden}.xbar i{display:block;height:100%;background:var(--c)}
+.xdots7{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:6px 0}.xdots7 i{aspect-ratio:1;border-radius:50%}
+.xbtn{background:var(--c);color:#fff;text-align:center;border-radius:12px;padding:9px;font-weight:600;margin-bottom:10px}
+.xem{display:flex;justify-content:space-between;font-size:22px;margin:6px 0}.xem span:nth-child(4){transform:scale(1.25);filter:drop-shadow(0 0 6px #F3C7CF)}
+.xpaper{border-radius:14px;padding:12px;background:#FBF7FF;background-image:repeating-linear-gradient(transparent 0 19px,#E3D7EC 19px 20px);line-height:20px;font-size:11px;min-height:170px;color:#3B2B47}
+.xtool{display:flex;gap:6px;margin-top:8px}.xtool span{flex:1;background:#fff;border-radius:10px;text-align:center;padding:6px 0;font-size:14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.xcb{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:8px}.xcb i{flex:1;background:var(--c);border-radius:6px 6px 2px 2px;opacity:.85;position:relative}.xcb i em{position:absolute;bottom:-15px;left:50%;translate:-50% 0;font-style:normal;font-size:8.5px;color:var(--muted)}
+.xnota p{display:flex;justify-content:space-between;font-size:10.5px;padding:3px 0;border-bottom:1px dashed #eadbd2}.xnota .t{font-weight:700;border:0}
+.xscan{border:2px dashed var(--c);border-radius:14px;padding:12px;text-align:center;font-size:11px;margin-bottom:10px}.xscan b{font-size:22px;display:block}
+.xsw{display:flex;gap:6px;margin-top:8px}.xsw i{width:22px;height:22px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #ddd}
+.xpd{display:flex;justify-content:center;gap:6px;margin-top:16px}.xpd i{width:7px;height:7px;border-radius:9px;background:#E8CFC2;transition:.3s;cursor:pointer}.xpd i.on{width:20px;background:var(--terra)}
+@media (max-width:860px){.xin{grid-template-columns:1fr;gap:22px}.xtabs{display:flex;overflow-x:auto;gap:8px;margin:0 -22px;padding:4px 22px 8px;scrollbar-width:none}.xtabs::-webkit-scrollbar{display:none}
+ .xtab{flex:none;padding:8px 12px 8px 8px;border-radius:999px;gap:8px}.xtab img{width:28px;border-radius:6px}.xtab .xe{font-size:20px;width:28px}.xtab .xd{display:none}.xtab b{font-size:13px;white-space:nowrap}.xtab.on{transform:none}
+ .xph{width:250px;height:500px}}
+/* testimoni */
+.xtesti{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;align-items:start}
+.xt{background:#fff;border-radius:22px;padding:22px;box-shadow:0 8px 22px rgba(60,35,25,.07);position:relative}
+.xt:before{content:"“";position:absolute;top:4px;left:16px;font-size:58px;color:#F6E3D8;font-family:Georgia,serif;line-height:1}
+.xt p{position:relative;font-size:14.5px;line-height:1.65}
+.xwho{display:flex;gap:10px;align-items:center;margin-top:14px}.xav{width:40px;height:40px;border-radius:50%;background:var(--peach);color:var(--terra);font-weight:700;display:grid;place-items:center;flex:none}
+.xwho b{display:block;font-size:14px}.xwho span{font-size:12.5px;color:var(--muted)}
+.xtp{display:inline-block;margin-top:10px;font-size:11.5px;font-weight:600;color:var(--terra);background:#FBEDE5;border-radius:999px;padding:3px 10px}
+.xstars{color:var(--gold);font-size:13px;letter-spacing:1px}
+.xswipe{display:none;text-align:center;font-size:12.5px;color:var(--muted);margin-top:6px}
+@media (max-width:900px){.xtesti{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:24px -22px 0;padding:6px 22px 16px;scrollbar-width:none}.xtesti::-webkit-scrollbar{display:none}.xt{flex:0 0 84%;scroll-snap-align:center}.xswipe{display:block}}
+/* bonus fitur aplikasi */
+.xfe{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.xfe div{background:#fff;border-radius:20px;padding:20px;box-shadow:0 6px 18px rgba(60,35,25,.06)}
+.xfe .ic{font-size:26px}.xfe b{display:block;margin:6px 0 4px;font-size:15.5px}.xfe span{display:block;font-size:13.5px;line-height:1.5;color:var(--muted)}
+@media (max-width:760px){.xfe{grid-template-columns:1fr 1fr;gap:10px}.xfe div{padding:14px}.xfe b{font-size:14px}.xfe span{font-size:12.5px}}
+/* hadiah, toast, pop-up */
+.xgift{position:fixed;right:16px;bottom:22px;z-index:61;width:58px;height:58px;border-radius:50%;border:0;background:var(--gold);font-size:28px;cursor:pointer;box-shadow:0 10px 24px rgba(40,30,25,.3);animation:xbob 2.2s ease-in-out infinite,xpulse 1.8s infinite}
+.xgift i{position:absolute;top:-4px;right:-4px;background:#D9534F;color:#fff;font-style:normal;font-size:11px;font-weight:700;border-radius:999px;padding:2px 6px}
+@media (max-width:760px){.xgift{bottom:84px;width:52px;height:52px;font-size:25px}}
+.xtt{position:fixed;left:16px;bottom:22px;z-index:59;max-width:320px;background:#fff;border-radius:18px;padding:12px 14px;box-shadow:0 14px 30px rgba(40,30,25,.18);display:flex;gap:10px;align-items:flex-start;transform:translateY(140%);opacity:0;transition:.5s cubic-bezier(.2,.9,.3,1.2)}
+.xtt.on{transform:none;opacity:1}.xtt .xav{width:36px;height:36px}.xtt p{font-size:12.5px;line-height:1.45}.xtt small{display:block;color:var(--muted);font-size:11.5px;margin-top:3px}
+@media (max-width:760px){.xtt{left:12px;right:80px;bottom:84px;max-width:none}}
+.xov{position:fixed;inset:0;z-index:100;background:rgba(40,28,22,.55);display:none;align-items:center;justify-content:center;padding:18px}
+.xov.on{display:flex;animation:xfade .25s ease}@keyframes xfade{from{opacity:0}to{opacity:1}}
+@keyframes xpop{0%{transform:translateY(40px) scale(.9);opacity:0}70%{transform:translateY(-6px) scale(1.02);opacity:1}100%{transform:none}}
+.xbox{position:relative;background:var(--cream);border-radius:28px;max-width:400px;width:100%;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 30px 60px rgba(0,0,0,.3);animation:xpop .5s cubic-bezier(.2,.9,.3,1.2)}
+.xtop{background:linear-gradient(135deg,#A5583A,#C47A57);color:#fff;padding:20px 22px 18px;text-align:center}
+.xtop .xtag{display:inline-block;background:var(--gold);color:#4A3608;font-weight:700;font-size:12px;border-radius:999px;padding:5px 12px;animation:xwig 3s infinite}
+.xtop h3{font-size:22px;line-height:1.25;margin:10px 0 4px}.xtop p{font-size:13.5px;opacity:.92}
+.xx{position:absolute;top:10px;right:12px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.22);color:#fff;font-size:18px;cursor:pointer;z-index:2}
+.xfan{position:relative;height:120px;margin:14px auto 0;max-width:300px}
+.xfan img{position:absolute;top:0;width:74px;border-radius:9px;border:3px solid #fff;box-shadow:0 10px 20px rgba(0,0,0,.25);animation:xflt 3.2s ease-in-out infinite}
+.xbody{padding:16px 22px 0}
+.xl{list-style:none;font-size:14px}.xl li{padding:3px 0}
+.xbuy{position:sticky;bottom:0;background:var(--cream);padding:12px 22px 16px;margin:10px -22px 0;box-shadow:0 -10px 16px -12px rgba(0,0,0,.2);text-align:center}
+.xpr s{color:var(--muted);font-size:16px;margin-right:8px}.xpr b{font-size:28px;color:var(--terra)}.xpr span{display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+.xgo{display:flex;justify-content:center;background:var(--terra);color:#fff;font-weight:700;font-size:16px;border-radius:999px;padding:15px;text-decoration:none;box-shadow:0 12px 24px -10px rgba(165,88,58,.8)}
+.xalt{display:block;margin-top:10px;font-size:13px;font-weight:600;color:var(--teal);text-decoration:none}
+.xlater{display:block;width:100%;background:none;border:0;color:var(--muted);font:inherit;font-size:13px;margin-top:8px;cursor:pointer}
+@media (max-height:720px){.xl{display:none}.xtop h3{font-size:19px}}
+@media (prefers-reduced-motion:reduce){.xwig,.xgift,.xtop .xtag,.xfan img{animation:none}}
 </style>
 </head>
 <body>
 
+<a class="xstrip" href="/planner/">🎉 Promo tahun baru Planner 2027: <b><s style="opacity:.7;color:#fff">Rp35rb</s> Rp29rb</b> · tinggal <b id="xsN">…</b><u>Lihat promo ›</u></a>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top"><img src="img/mark.png" alt=""><span>littlesnoor</span></a>
@@ -252,14 +333,15 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
       <a href="#produk">Produk</a>
       <a href="#paket">Paket Hemat</a>
       <a href="#video">Video</a>
-      <a href="#aplikasi">Aplikasi</a>
+      <a href="#intip">Intip aplikasi</a>
+      <a href="#testimoni">Testimoni</a>
       <a href="#cerita">Cerita</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn-primary" href="https://lynk.id/littlesnoor" target="_blank" rel="noopener">Belanja</a>
     </nav>
   </div>
   <nav class="mnav" aria-label="Menu">
-    <a href="#produk">Produk</a><a href="#paket">Paket Hemat</a><a href="#video">Video</a><a href="#aplikasi">Aplikasi</a><a href="#cerita">Cerita</a><a href="#faq">FAQ</a>
+    <a href="#produk">Produk</a><a href="#paket">Paket Hemat</a><a href="#video">Video</a><a href="#intip">Intip aplikasi</a><a href="#testimoni">Testimoni</a><a href="#cerita">Cerita</a><a href="#faq">FAQ</a>
   </nav>
 </header>
 
@@ -300,6 +382,44 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
   </div>
 </section>
 
+<!-- INTIP APLIKASI -->
+<section id="intip">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Intip aplikasinya</span>
+      <h2>Begini isinya di HP-mu</h2>
+      <p class="lead">Ketuk produknya untuk melihat tampilan aplikasinya.</p>
+    </div>
+    <div class="xin">
+      <div class="xtabs"><button class="xtab on" style="--c:var(--teal)" data-i="0"><img src="img/planner-2027-id.jpg" alt=""><div class="xtx"><b>Planner Muslimah 2027</b><small class="xd">Habit tracker, ibadah & Ramadhan</small></div></button><button class="xtab" style="--c:var(--rose)" data-i="1"><img src="img/mulai-lagi-id.jpg" alt=""><div class="xtx"><b>Mulai Lagi</b><small class="xd">Refleksi 30 hari & pencatat mood</small></div></button><button class="xtab" style="--c:var(--plum)" data-i="2"><img src="img/catatan-majelis-id.jpg" alt=""><div class="xtx"><b>Catatan Majelis</b><small class="xd">Catat kajian: ketik, tulis tangan, suara</small></div></button><button class="xtab" style="--c:var(--sage)" data-i="3"><img src="img/cukup-id.jpg" alt=""><div class="xtx"><b>Cukup</b><small class="xd">Grafik keuangan & kartu Saku</small></div></button><button class="xtab" style="--c:var(--terra)" data-i="4"><img src="img/catat-usaha-id.jpg" alt=""><div class="xtx"><b>Catat Usaha</b><small class="xd">Scan kemasan, nota & laba</small></div></button><button class="xtab" style="--c:var(--gold)" data-i="5"><span class=xe>🎁</span><div class="xtx"><b>Bonus di semua aplikasi</b><small class="xd">Kosakata Inggris & ganti tema</small></div></button></div>
+      <div><div class="xph"><div class="xsc"><div class="xsl on" style="--c:var(--teal)"><h4>Habit tracker 🔥</h4><div class="xs">Planner 2027 · warna sesuai pencapaian</div>
+<div class="xc"><b>Desember</b><div class="xdots7"><i style="background:#22687A"></i><i style="background:#3E8EA0"></i><i style="background:#22687A"></i><i style="background:#7DB9C7"></i><i style="background:#3E8EA0"></i><i style="background:#3E8EA0"></i><i style="background:#22687A"></i><i style="background:#22687A"></i><i style="background:#22687A"></i><i style="background:#22687A"></i><i style="background:#3E8EA0"></i><i style="background:#7DB9C7"></i><i style="background:#3E8EA0"></i><i style="background:#22687A"></i><i style="background:#22687A"></i><i style="background:#7DB9C7"></i><i style="background:#7DB9C7"></i><i style="background:#3E8EA0"></i><i style="background:#3E8EA0"></i><i style="background:#22687A"></i><i style="background:#7DB9C7"></i><i style="background:#E6EEF0"></i><i style="background:#7DB9C7"></i><i style="background:#7DB9C7"></i><i style="background:#E6EEF0"></i><i style="background:#E6EEF0"></i><i style="background:#7DB9C7"></i><i style="background:#7DB9C7"></i></div><small>26 dari 31 hari tilawah ✓</small></div>
+<div class="xc" style="background:linear-gradient(135deg,#22687A,#4FA3B8);color:#fff"><small style="color:#d7eef3">Menuju Ramadhan 1448 H</small><b style="font-size:22px;display:block"><span class="xram">68</span> hari lagi</b><small style="color:#d7eef3">bisa dibagikan ke status 📤</small></div>
+<div class="xbtn">Lanjutkan jurnal</div></div>
+<div class="xsl" style="--c:var(--rose)"><h4>Mulai Lagi 🌱</h4><div class="xs">Hari 12 dari 30</div>
+<div class="xc"><b>Bagaimana perasaanmu hari ini?</b><div class="xem"><span>😔</span><span>😐</span><span>🙂</span><span>😊</span><span>🤍</span></div></div>
+<div class="xc"><b>Apa yang ingin kamu lepaskan hari ini?</b><small style="margin-top:6px;line-height:1.5">Rasa takut tertinggal dari orang lain. Aku mau jalan sesuai waktuku sendiri…</small></div>
+<div class="xc"><b>Progres</b><div class="xbar"><i style="width:40%"></i></div><small>🏅 Sertifikat menunggu di hari ke-30</small></div></div>
+<div class="xsl" style="--c:var(--plum)"><h4>Catatan Majelis 📖</h4><div class="xs">Kajian Ahad · Adab menuntut ilmu</div>
+<div class="xpaper">Ilmu sebelum amal.<br>Niat diluruskan setiap mau belajar.<br>Catat, ulangi, amalkan 🤍<br>“Barangsiapa menempuh jalan…”</div>
+<div class="xtool"><span>⌨️</span><span>✍️</span><span>🎙️</span><span style="background:#F3ECF6">🎨</span></div>
+<div class="xc" style="margin-top:10px"><small>Pilih kertas: bergaris · polos · kotak · titik</small></div></div>
+<div class="xsl" style="--c:var(--sage)"><h4>Cukup 💚</h4><div class="xs">Desember 2026</div>
+<div class="xc"><small>Sisa bulan ini</small><b style="font-size:20px;color:var(--sage)">Rp1.250.000</b></div>
+<div class="xc"><b>Ke mana uangmu pergi?</b><div class="xcb"><i style="height:85%"><em>Makan</em></i><i style="height:55%"><em>Transport</em></i><i style="height:38%"><em>Belanja</em></i><i style="height:25%"><em>Sedekah</em></i></div><div style="height:12px"></div></div>
+<div class="xc" style="background:#EEF5F0"><small>✨ Saku hari ini</small><b>“Cukup itu bukan soal jumlah, tapi soal hati.”</b></div></div>
+<div class="xsl" style="--c:var(--terra)"><h4>Catat Usaha 🧾</h4><div class="xs">Toko Kue Bunda</div>
+<div class="xscan"><b>📷</b>Scan kemasan produk<br><small style="color:var(--muted)">langsung masuk ke daftar produk</small></div>
+<div class="xc xnota"><p><span>Brownies x2</span><span>60.000</span></p><p><span>Bolu pandan x1</span><span>45.000</span></p><p class="t"><span>Total</span><span>105.000</span></p></div>
+<div class="xbtn">📤 Kirim nota lewat WA</div></div>
+<div class="xsl" style="--c:var(--teal)"><h4>Bonus ✨</h4><div class="xs">Ada di semua aplikasi littlesnoor</div>
+<div class="xc"><small>🇬🇧 Kata hari ini</small><b style="font-size:19px;color:var(--teal)">Grateful 🔊</b><small>/ˈɡreɪt.fəl/ · bersyukur</small><small style="margin-top:4px;color:var(--ink)">“I am grateful for today.”</small></div>
+<div class="xc"><b>🎨 Ganti tampilan</b><div class="xsw"><i style="background:#22687A"></i><i style="background:#B76E79"></i><i style="background:#5E8B6A"></i><i style="background:#5B4370"></i><i style="background:#E2B23C"></i><i style="background:linear-gradient(135deg,#9CC9A5,#5E8B6A)"></i></div></div>
+<div class="xc"><b>🎙️ Malas mengetik?</b><small>Ngomong aja, otomatis jadi teks</small></div></div></div></div><div class="xpd"><i class=on></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </div>
+</section>
+
 <!-- PRODUCTS -->
 <section id="produk">
   <div class="wrap">
@@ -317,7 +437,7 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
           <h3>Planner Muslimah 2027</h3>
           <p class="tagline">Satu tahun yang ditata dengan tenang · <a href="/planner/" style="color:var(--c);font-weight:600">lihat detail →</a></p>
           <ul><li>Jurnal harian & ibadah</li><li>Kalender Hijriah</li><li>Habit tracker & target tahunan</li><li>Persiapan Ramadhan 1448 H</li></ul>
-          <div class="buy"><div class="price">Rp29.000<small>PDF + aplikasi</small></div><a class="btn" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">Beli</a></div>
+          <div class="buy"><div class="price"><s>Rp35.000</s>Rp29.000<small>PDF + aplikasi</small><span class="xpromo">Promo s.d. 31 Des</span></div><a class="btn xwig" href="https://lynk.id/littlesnoor/2q0v7823ed4w" target="_blank" rel="noopener">Beli</a></div>
         </div>
       </article>
 
@@ -448,11 +568,30 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
         <p>Ambil semuanya sekaligus. Satu kali beli, kelima aplikasi langsung terbuka untuk emailmu.</p>
         <ul><li>Planner Muslimah 2027</li><li>Mulai Lagi</li><li>Catatan Majelis</li><li>Cukup</li><li>Catat Usaha</li><li>5 PDF + 5 aplikasi</li></ul>
         <div style="margin-top:22px"><div class="old">Normal Rp141.000</div><span class="new">Rp99.000</span><span class="save">Hemat Rp42rb</span></div>
-        <a class="btn" href="https://lynk.id/littlesnoor/68wd1jgl36n3" target="_blank" rel="noopener">Ambil paketnya</a>
+        <a class="btn xwig" href="https://lynk.id/littlesnoor/68wd1jgl36n3" target="_blank" rel="noopener">Ambil paketnya</a>
       </div>
       <div class="minis" aria-hidden="true">
         <img src="img/planner-2027-id.jpg" alt=""><img src="img/mulai-lagi-id.jpg" alt=""><img src="img/catatan-majelis-id.jpg" alt=""><img src="img/cukup-id.jpg" alt=""><img src="img/catat-usaha-id.jpg" alt="">
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS FITUR APLIKASI -->
+<section id="fitur-app" style="padding-top:10px">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Ada di semua aplikasi</span>
+      <h2>Bonus fitur yang ikut kamu dapat 🎁</h2>
+      <p class="lead">Beli satu produk pun, semua ini sudah ada di aplikasinya, dan terus bertambah lewat update gratis.</p>
+    </div>
+    <div class="xfe">
+      <div><span class="ic">🇬🇧</span><b>Kosakata Inggris harian</b><span>Satu kata baru tiap hari, lengkap dengan arti, contoh kalimat dan suara pengucapan yang natural.</span></div>
+      <div><span class="ic">🎨</span><b>Ganti tampilan</b><span>Pilih tema warna dan latar yang kamu suka, termasuk latar bernuansa alam.</span></div>
+      <div><span class="ic">✍️</span><b>Menulis sesukamu</b><span>Ketik, tulis tangan, atau rekam suara yang otomatis jadi teks.</span></div>
+      <div><span class="ic">🔔</span><b>Pengingat</b><span>Diingatkan untuk menulis dan mengecek target, biar tetap istiqamah.</span></div>
+      <div><span class="ic">☁️</span><b>Online &amp; offline</b><span>Tetap bisa dipakai tanpa internet, lalu tersinkron otomatis di HP dan laptop.</span></div>
+      <div><span class="ic">🏅</span><b>Lencana &amp; Traktiran</b><span>Lencana untuk yang rutin menulis, dan Traktiran bulanan untuk user paling konsisten.</span></div>
     </div>
   </div>
 </section>
@@ -491,6 +630,27 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
       <div class="step"><b>Pasang di layar utama</b><span>Buka produkmu dari rak, lalu mulai menulis atau bicara.</span></div>
     </div>
     <div class="privacy"><span style="font-size:26px">🤍</span><span>Isi jurnalmu tersimpan di akunmu dan tersinkron otomatis, jadi tidak hilang walaupun ganti HP. Hanya kamu yang bisa membukanya lewat login dengan emailmu, dan tetap bisa dipakai tanpa internet.</span></div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Cerita mereka</span>
+      <h2>Kata user littlesnoor 🤍</h2>
+      <p class="lead">Cerita asli dari user yang sudah memakai aplikasinya.</p>
+    </div>
+    <div class="xtesti">
+      <div class="xt"><span class="xstars">★★★★★</span><p>Alhamdulillah sejauh ini bagus aplikasinya, tetap bisa mode offline dan langsung sinkron ketika mode online. Untuk fitur mungkin ke depannya bisa ditambah lagi.</p><div class="xwho"><span class="xav">P</span><div><b>User P.</b><span>Pakai online &amp; offline</span></div></div><em class="xtp" style="font-style:normal">Planner Muslimah 2027</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>Saya orangnya suka buat plan, cuma kadang tidak konsisten karena tidak ada pengingat. Insya Allah semoga dengan wasilah planner ini saya bisa istiqamah menjalankan plan yang sudah direncanakan.</p><div class="xwho"><span class="xav">R</span><div><b>User R.</b><span>Si suka bikin rencana</span></div></div><em class="xtp" style="font-style:normal">Planner Muslimah 2027</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>All in one tools untuk menata hidup! Paperless, dan yang paling penting ramah di dompet. Baarakallaahu fiik untuk dinda creatornya, semoga bisa menjadi amal jariyah.</p><div class="xwho"><span class="xav">N</span><div><b>User N.</b><span>Si penata hidup</span></div></div><em class="xtp" style="font-style:normal">Cukup &amp; Planner 2027</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>Saya selalu mencatat sebelum tidur. Ada reminder juga, dan setiap tabel isian bisa rekam suara, jadi sambil baring nggak perlu ngetik lagi, cukup ngomong aja dan otomatis jadi teks. Thanks littlesnoor sudah bikin malamku selalu lega ✨</p><div class="xwho"><span class="xav">H</span><div><b>User H.</b><span>Ngejurnal sebelum tidur</span></div></div><em class="xtp" style="font-style:normal">Paket 5 produk</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>Saya biasa menulis di WhatsApp atau di notes HP dan itu berantakan. Sejak punya littlesnoor, notes-ku lebih rapi dan terarsipkan dengan baik. Kapan waktu butuh dibaca ulang, tinggal buka aplikasi 😍</p><div class="xwho"><span class="xav">W</span><div><b>User W.</b><span>Notes-nya jadi rapi</span></div></div><em class="xtp" style="font-style:normal">Paket 5 produk</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>Selama ini aku suka nyatat materi kajian atau rapat di WhatsApp aja. Sekarang materinya dicatat di Catatan Majelis, jadi lebih menyenangkan dan memudahkan. Semoga bernilai pahala untuk yang buat aplikasi 🥰</p><div class="xwho"><span class="xav">A</span><div><b>User A.</b><span>Si rajin catat kajian</span></div></div><em class="xtp" style="font-style:normal">Catatan Majelis &amp; Catat Usaha</em></div>
+      <div class="xt"><span class="xstars">★★★★★</span><p>Selalu mengusahakan meninggalkan jejak setiap kajian atau pertemuan. Nah… aplikasi ini sangat membantu memudahkan dalam hal pencatatan.</p><div class="xwho"><span class="xav">F</span><div><b>User F.</b><span>Rajin meninggalkan jejak</span></div></div><em class="xtp" style="font-style:normal">Catatan Majelis &amp; Catat Usaha</em></div>
+    </div>
+    <p class="xswipe">← geser untuk baca cerita lainnya →</p>
   </div>
 </section>
 
@@ -551,8 +711,53 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
   </div>
 </footer>
 
-<a class="mcta" href="https://lynk.id/littlesnoor/68wd1jgl36n3" target="_blank" rel="noopener">Paket 5 produk, hemat Rp42rb <b>Rp99rb</b></a>
+<a class="mcta" style="animation:xwig 3.6s ease-in-out infinite" href="https://lynk.id/littlesnoor/68wd1jgl36n3" target="_blank" rel="noopener">Paket 5 produk, hemat Rp42rb <b>Rp99rb</b></a>
 
+<button class="xgift" id="xgift" aria-label="Lihat penawaran"><i>1</i>🎁</button>
+<div class="xtt" id="xtt"></div>
+<div class="xov" id="xov" role="dialog" aria-modal="true"><div class="xbox">
+  <button class="xx" id="xx" aria-label="Tutup">✕</button>
+  <div class="xtop"><span class="xtag">🎁 Paket Hemat</span><h3>Semua 5 produk littlesnoor,<br>sekali bayar</h3><p>5 PDF + 5 aplikasi, terbuka di satu email</p><div class="xfan"><img src="img/planner-2027-id.jpg" alt="" style="left:8px;transform:rotate(-12deg);z-index:3;animation-delay:0.0s"><img src="img/mulai-lagi-id.jpg" alt="" style="left:54px;transform:rotate(-6deg);z-index:4;animation-delay:0.5s"><img src="img/catatan-majelis-id.jpg" alt="" style="left:100px;transform:rotate(0deg);z-index:5;animation-delay:1.0s"><img src="img/cukup-id.jpg" alt="" style="left:146px;transform:rotate(6deg);z-index:4;animation-delay:1.5s"><img src="img/catat-usaha-id.jpg" alt="" style="left:192px;transform:rotate(12deg);z-index:3;animation-delay:2.0s"></div></div>
+  <div class="xbody">
+    <ul class="xl"><li>📅 Planner Muslimah 2027</li><li>🌱 Mulai Lagi · 📖 Catatan Majelis</li><li>💚 Cukup · 🧾 Catat Usaha</li><li>🎁 Bonus: kosakata Inggris harian &amp; ganti tema</li></ul>
+    <div class="xbuy"><div class="xpr"><s>Rp141.000</s><b>Rp99.000</b><span>hemat Rp42rb dibanding beli satu-satu</span></div>
+      <a class="xgo xwig" href="https://lynk.id/littlesnoor/68wd1jgl36n3" target="_blank" rel="noopener">Ambil paketnya 🎁</a>
+      <a class="xalt xplan" href="/planner/">Atau Planner 2027 saja, promo Rp29rb s.d. 31 Des →</a>
+      <button class="xlater" id="xlater">Nanti dulu, aku lihat-lihat dulu</button></div>
+  </div></div></div>
+<script>
+(function(){
+  var END=new Date("2026-12-31T23:59:59+07:00"),now=new Date();
+  function days(d){return Math.max(0,Math.floor((d-new Date())/864e5))}
+  if(now>END){ /* promo Planner selesai: harga normal */
+    document.querySelectorAll(".xstrip,.xpromo,.xplan,.price s").forEach(function(x){x.remove()});
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(/Rp29\.000/.test(n.nodeValue)&&n.parentNode.closest&&n.parentNode.closest('article .price')&&n.parentNode.closest('article').querySelector('h3').textContent.indexOf('Planner')>=0)n.nodeValue=n.nodeValue.replace('Rp29.000','Rp35.000');n.nodeValue=n.nodeValue.replace(/Rp141\.000/g,"Rp147.000").replace(/Rp42rb/g,"Rp48rb");}
+  } else {var e=document.getElementById("xsN");if(e)e.textContent=(days(END)>0?days(END)+" hari lagi":"hari ini");}
+  var xr=document.querySelector(".xram");if(xr)xr.textContent=days(new Date(2027,1,8));
+  /* intip aplikasi */
+  var S=[].slice.call(document.querySelectorAll(".xsl")),B=[].slice.call(document.querySelectorAll(".xtab")),D=[].slice.call(document.querySelectorAll(".xpd i")),k=0,t;
+  function go(i,user){S[k].classList.remove("on");B[k].classList.remove("on");D[k].classList.remove("on");k=(i+S.length)%S.length;S[k].classList.add("on");B[k].classList.add("on");D[k].classList.add("on");
+    if(user&&innerWidth<=860)B[k].scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});}
+  function play(){clearInterval(t);t=setInterval(function(){go(k+1)},3400)}
+  B.forEach(function(b,i){b.onclick=function(){go(i,1);play()}});D.forEach(function(d,i){d.onclick=function(){go(i,1);play()}});play();
+  /* pop-up */
+  var ov=document.getElementById("xov"),seen=false;try{seen=sessionStorage.getItem("ln_hpop")==="1"}catch(e){}
+  function open(){ov.classList.add("on");seen=true;try{sessionStorage.setItem("ln_hpop","1")}catch(e){}document.querySelector("#xgift i").style.display="none"}
+  function close(){ov.classList.remove("on")}
+  document.getElementById("xx").onclick=close;document.getElementById("xlater").onclick=close;ov.addEventListener("click",function(e){if(e.target===ov)close()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});document.getElementById("xgift").onclick=open;
+  document.querySelector(".xgo").addEventListener("click",function(){try{fbq('track','AddToCart',{content_name:'Paket 5 produk',content_type:'product',value:99000,currency:'IDR'})}catch(e){}});
+  if(!seen){var tm=setTimeout(function(){if(!seen)open()},12000);
+    window.addEventListener("scroll",function sc(){if(seen){window.removeEventListener("scroll",sc);return}if(window.scrollY/(document.body.scrollHeight-innerHeight)>.45){clearTimeout(tm);open();window.removeEventListener("scroll",sc)}},{passive:true});
+    document.addEventListener("mouseout",function(e){if(!seen&&!e.relatedTarget&&e.clientY<5){clearTimeout(tm);open()}});}
+  /* testimoni mengambang */
+  var TT=[].slice.call(document.querySelectorAll("#testimoni .xt")).map(function(el){var p=el.querySelector("p").textContent;return {t:p.length>90?p.slice(0,87).replace(/\s+\S*$/,"")+"…":p,n:el.querySelector(".xwho b").textContent,a:el.querySelector(".xav").textContent}});
+  var tt=document.getElementById("xtt"),j=0;
+  function show(){var r=document.getElementById("testimoni").getBoundingClientRect();if(!TT.length||ov.classList.contains("on")||(r.top<innerHeight&&r.bottom>0))return;var o=TT[j++%TT.length];
+    tt.innerHTML='<span class="xav">'+o.a+'</span><div><span class="xstars" style="font-size:11px">★★★★★</span><p>“'+o.t.replace(/</g,"&lt;")+'”</p><small>'+o.n+' · user littlesnoor</small></div>';tt.classList.add("on");setTimeout(function(){tt.classList.remove("on")},6500)}
+  setTimeout(function(){show();setInterval(show,16000)},6000);
+})();
+</script>
 <script>try{localStorage.removeItem("ln_ref")}catch(e){}</script>
 </body>
 </html>
