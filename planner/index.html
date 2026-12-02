@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+<script>/* jalur affiliate: /go/<nama> -> ?ref=<nama>&aff=<id lynk> -> tandai 30 hari -> lynk.id/a/<id> (komisi tercatat di Lynk) */
+(function(){try{var q=new URLSearchParams(location.search),r=q.get("ref"),a=q.get("aff");
+if(r&&a&&/^[0-9]{5,15}$/.test(a)&&/^[a-z0-9_-]{1,30}$/i.test(r)){try{localStorage.setItem("ln_aff",JSON.stringify({n:r,a:a,t:Date.now()}))}catch(e){}location.replace("https://lynk.id/a/"+a);}}catch(e){}
+window.lnAff=function(){try{var v=JSON.parse(localStorage.getItem("ln_aff")||"null");return v&&Date.now()-v.t<30*864e5?v:null}catch(e){return null}};})();</script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
