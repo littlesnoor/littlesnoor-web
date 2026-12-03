@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+<meta charset="utf-8">
 <script>/* jalur affiliate: /go/<nama> -> ?ref=<nama>&aff=<id lynk> -> tandai 30 hari -> lynk.id/a/<id> (komisi tercatat di Lynk) */
 (function(){try{var q=new URLSearchParams(location.search),r=q.get("ref"),a=q.get("aff");
 if(r&&a&&/^[0-9]{5,15}$/.test(a)&&/^[a-z0-9_-]{1,30}$/i.test(r)){try{localStorage.setItem("ln_aff",JSON.stringify({n:r,a:a,t:Date.now()}))}catch(e){}location.replace("https://lynk.id/a/"+a);}}catch(e){}
@@ -23,7 +24,6 @@ fbq('track', 'ViewContent', {content_name:'Planner Muslimah 2027', content_ids:[
 src="https://www.facebook.com/tr?id=1211048478134948&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planner Muslimah 2027 + Aplikasi · littlesnoor</title>
 <meta name="description" content="Tata tahun 2027 dengan tenang. PDF planner 59 halaman + aplikasi di HP: jurnal harian, checklist ibadah, kalender Hijriah, habit tracker, target, muhasabah dan persiapan Ramadhan 1448 H. Sekali bayar Rp29.000.">
@@ -769,5 +769,6 @@ try{localStorage.removeItem("ln_ref")}catch(e){}
  function play(){clearInterval(t);t=setInterval(function(){go(k+1)},3200);}
  D.forEach(function(d,i){d.onclick=function(){go(i);play();}});play();})();
 </script>
+<script src="/checkout.js" charset="utf-8" defer></script>
 </body>
 </html>

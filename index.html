@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+<meta charset="utf-8">
 <script>/* jalur affiliate: /go/<nama> -> ?ref=<nama>&aff=<id lynk> -> tandai 30 hari -> lynk.id/a/<id> (komisi tercatat di Lynk) */
 (function(){try{var q=new URLSearchParams(location.search),r=q.get("ref"),a=q.get("aff");
 if(r&&a&&/^[0-9]{5,15}$/.test(a)&&/^[a-z0-9_-]{1,30}$/i.test(r)){try{localStorage.setItem("ln_aff",JSON.stringify({n:r,a:a,t:Date.now()}))}catch(e){}location.replace("https://lynk.id/a/"+a);}}catch(e){}
@@ -22,7 +23,6 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1211048478134948&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>littlesnoor · Jurnal & aplikasi untuk tumbuh pelan-pelan</title>
 <meta name="description" content="Planner, catatan keuangan dan workbook untuk muslimah yang ingin hidup tanpa terburu-buru. Sekali beli dapat PDF siap cetak + aplikasi di HP & laptop.">
@@ -763,5 +763,6 @@ footer{padding:50px 0 40px;border-top:1px solid rgba(165,88,58,.12);margin-top:3
 })();
 </script>
 <script>try{localStorage.removeItem("ln_ref")}catch(e){}</script>
+<script src="/checkout.js" charset="utf-8" defer></script>
 </body>
 </html>
