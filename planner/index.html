@@ -2,10 +2,15 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<script>/* jalur affiliate: /go/<nama> -> ?ref=<nama>&aff=<id lynk> -> tandai 30 hari -> lynk.id/a/<id> (komisi tercatat di Lynk) */
+<script>/* affiliate: /go/<nama> -> littlesnoor.com/?ref=<nama>&aff=<id> (web tampil dulu, ditandai 30 hari).
+ Saat klik Beli: lewat lynk.id/a/<id> dulu (komisi tercatat), lalu kalau Lynk balik ke web, langsung diteruskan ke produk di Lynk. */
 (function(){try{var q=new URLSearchParams(location.search),r=q.get("ref"),a=q.get("aff");
-if(r&&a&&/^[0-9]{5,15}$/.test(a)&&/^[a-z0-9_-]{1,30}$/i.test(r)){try{localStorage.setItem("ln_aff",JSON.stringify({n:r,a:a,t:Date.now()}))}catch(e){}location.replace("https://lynk.id/a/"+a);}}catch(e){}
-window.lnAff=function(){try{var v=JSON.parse(localStorage.getItem("ln_aff")||"null");return v&&Date.now()-v.t<30*864e5?v:null}catch(e){return null}};})();</script>
+if(r&&a&&/^[0-9]{5,15}$/.test(a)&&/^[a-z0-9_-]{1,30}$/i.test(r)){try{localStorage.setItem("ln_aff",JSON.stringify({n:r,a:a,t:Date.now()}))}catch(e){}
+ q.delete("ref");q.delete("aff");try{history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")+location.hash)}catch(e){}}}catch(e){}
+window.lnAff=function(){try{var v=JSON.parse(localStorage.getItem("ln_aff")||"null");return v&&Date.now()-v.t<30*864e5?v:null}catch(e){return null}};
+try{var g=sessionStorage.getItem("ln_aff_go");if(g){sessionStorage.removeItem("ln_aff_go");if(/^https:\/\/lynk\.id\/littlesnoor\//.test(g))location.replace(g);}}catch(e){}
+document.addEventListener("click",function(e){var l=e.target.closest&&e.target.closest('a[href*="lynk.id/littlesnoor/"]'),v=window.lnAff();if(!l||!v)return;
+ e.preventDefault();try{sessionStorage.setItem("ln_aff_go",l.href)}catch(x){}location.href="https://lynk.id/a/"+v.a;},true);})();</script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
