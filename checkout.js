@@ -1,7 +1,7 @@
 /* littlesnoor checkout (Midtrans Snap). Harga final ditentukan server (tabel checkout_items). */
 (function(){
-var LNCO={ck:"",prod:false,fn:"https://bbldcyxwxwsqemycjgog.supabase.co/functions/v1/midtrans?a=checkout"};
-if(!LNCO.ck)return; /* belum ada Client Key: tombol tetap ke Lynk */
+var LNCO={on:false,ck:"Mid-client-Bx99bFN8hVUAdP_0",prod:false,fn:"https://bbldcyxwxwsqemycjgog.supabase.co/functions/v1/midtrans?a=checkout"};
+if(!LNCO.on||!LNCO.ck)return; /* checkout belum dinyalakan: tombol tetap ke Lynk */
 var MAP={"2q0v7823ed4w":["planner","Planner Muslimah 2027",29000],"7n27pp8ex5r9":["mulai-lagi","Mulai Lagi",29000],
 "0o5ky1d05nd0":["majelis","Catatan Majelis",29000],"39q7xyvx2ky6":["cukup","Cukup",25000],
 "rnrwkmq2w2qy":["usaha","Catat Usaha",29000],"68wd1jgl36n3":["paket","Paket 5 produk littlesnoor",99000]};
